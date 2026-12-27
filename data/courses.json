@@ -1,0 +1,83 @@
+[
+  {
+    "id": "69adb195-c1b7-48e3-8fdc-75b6d36edfe7",
+    "title": "Introduction to Web Technologies",
+    "instructor": "Alina Auyezkhan",
+    "level": "beginner",
+    "credits": 5,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-25T10:17:23.035Z"
+  },
+  {
+    "id": "46c03430-f228-4991-9654-b5625d1ee03b",
+    "title": "Web Technologies 2 (Back End)",
+    "instructor": "Daniyar Omarov",
+    "level": "intermediate",
+    "credits": 6,
+    "createdAt": "2026-12-01T09:05:00.000Z",
+    "updatedAt": "2026-12-01T09:05:00.000Z"
+  },
+  {
+    "id": "96cf07f9-0b4b-494c-a292-0acf7c09c953",
+    "title": "Database Systems",
+    "instructor": "Marat Zhunussov",
+    "level": "intermediate",
+    "credits": 6,
+    "createdAt": "2026-12-02T10:00:00.000Z",
+    "updatedAt": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "id": "137151b8-2597-4a28-98e8-2c4a0fbfb552",
+    "title": "Design and Analysis of Algorithms",
+    "instructor": "Rakhymbaeva Zhaniya",
+    "level": "advanced",
+    "credits": 5,
+    "createdAt": "2026-12-02T10:30:00.000Z",
+    "updatedAt": "2026-12-25T09:35:53.681Z"
+  },
+  {
+    "id": "53001dbc-ece6-4b23-b653-8641f317abdb",
+    "title": "Computer Organization and Architecture",
+    "instructor": "Timur Bekov",
+    "level": "beginner",
+    "credits": 4,
+    "createdAt": "2026-12-03T11:00:00.000Z",
+    "updatedAt": "2026-12-03T11:00:00.000Z"
+  },
+  {
+    "id": "2d75a1cb-9812-42ce-85cc-1dfab6c6342b",
+    "title": "Distributed Systems",
+    "instructor": "Sanzhar Akhmetov",
+    "level": "beginner",
+    "credits": 8,
+    "createdAt": "2026-12-03T11:30:00.000Z",
+    "updatedAt": "2026-12-25T09:39:20.470Z"
+  },
+  {
+    "id": "8b6643c0-0913-4c64-be04-3de730935647",
+    "title": "Discrete Math",
+    "instructor": "Zhandesh Altyngul",
+    "level": "advanced",
+    "credits": 4,
+    "createdAt": "2026-12-25T09:33:19.426Z",
+    "updatedAt": "2026-12-25T09:33:19.426Z"
+  },
+  {
+    "id": "ce4a158b-5863-4ca8-b286-d064ec0abf55",
+    "title": "Linear Algebra",
+    "instructor": "Diana Bolatova",
+    "level": "advanced",
+    "credits": 4,
+    "createdAt": "2026-12-25T09:34:10.717Z",
+    "updatedAt": "2026-12-25T09:34:10.717Z"
+  },
+  {
+    "id": "abd2067e-946b-4487-b1c1-300b3fc315cc",
+    "title": "Software Design Patterns",
+    "instructor": "Mektepbaeva Aruzhan",
+    "level": "advanced",
+    "credits": 5,
+    "createdAt": "2026-12-25T09:37:41.958Z",
+    "updatedAt": "2026-12-25T09:37:41.958Z"
+  }
+]
